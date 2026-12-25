@@ -1,21 +1,13 @@
-# Python / Django
-__pycache__/
-*.py[cod]
-*$py.class
 venv/
 .venv/
-*.sqlite3
 backend/.env
 backend/media/
 backend/staticfiles/
-
-# Node / React
 frontend/node_modules/
 frontend/dist/
 frontend/.env
-
-# Editors / OS
+__pycache__/
+*.py[cod]
 .vscode/
-.idea/
 .DS_Store
 Thumbs.db

@@ -140,6 +140,9 @@ CORS_ALLOWED_ORIGINS = [
         'http://localhost:5173,http://127.0.0.1:5173',
     ).split(',') if o.strip()
 ]
+CORS_ALLOWED_ORIGIN_REGEXES = [
+    r"^https://(?:[a-z0-9](?:[a-z0-9-]*[a-z0-9])?\.)+vercel\.app$",
+]
 CORS_ALLOW_CREDENTIALS = True
 
 DATA_UPLOAD_MAX_MEMORY_SIZE = 5 * 1024 * 1024

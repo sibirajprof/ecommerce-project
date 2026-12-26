@@ -34,6 +34,7 @@ cp .env.example .env
 *(If `mysqlclient` fails to install on Windows, install `PyMySQL` and uncomment the two lines in `backend/config/__init__.py`.)*
 
 For deployment, set `DATABASE_URL` to the hosted database's connection URL. When set, it overrides the local MySQL `DB_*` settings. For Render, add the database URL in the web service's Environment settings and run `python manage.py migrate` as the Pre-Deploy Command rather than the Build Command.
+The backend allows HTTPS origins on `*.vercel.app` for Vercel deployments; add any custom frontend origin to `CORS_ALLOWED_ORIGINS`.
 
 Run migrations, create an admin user, and optionally load sample data:
 ```bash

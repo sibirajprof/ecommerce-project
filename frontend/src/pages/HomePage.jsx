@@ -69,7 +69,6 @@ export default function HomePage() {
 
           <div
             style={{
-              
               background: 'rgba(255,255,255,0.08)',
               border: '1px solid rgba(255,255,255,0.16)',
               borderRadius: 16,

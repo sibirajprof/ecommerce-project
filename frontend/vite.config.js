@@ -7,4 +7,19 @@ export default defineConfig({
     port: 5173,
     open: false,
   },
+  build: {
+    target: 'es2020',
+    sourcemap: false,
+    cssCodeSplit: true,
+    chunkSizeWarningLimit: 600,
+    rollupOptions: {
+      output: {
+        manualChunks: {
+          'react-vendor': ['react', 'react-dom', 'react-router-dom'],
+          'ui-vendor': ['lucide-react'],
+          'http-vendor': ['axios'],
+        },
+      },
+    },
+  },
 });

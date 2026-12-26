@@ -9,7 +9,7 @@ A full-stack e-commerce application built with **React.js + Django REST Framewor
 ## Tech Stack
 - **Frontend:** React.js (Vite), React Router DOM, Axios, HTML5, CSS3, JavaScript
 - **Backend:** Python, Django 5, Django REST Framework, SimpleJWT, Django Filter, Django CORS Headers
-- **Database:** MySQL 8.0+ (via Django ORM)
+- **Database:** MySQL 8.0+ locally; PostgreSQL or MySQL via `DATABASE_URL` when hosted
 
 ## 1. MySQL Database Setup
 Log in to MySQL (Workbench or CLI) and create the database:
@@ -32,6 +32,8 @@ cp .env.example .env
 # Edit backend/.env and set DB_PASSWORD to your MySQL password
 ```
 *(If `mysqlclient` fails to install on Windows, install `PyMySQL` and uncomment the two lines in `backend/config/__init__.py`.)*
+
+For deployment, set `DATABASE_URL` to the hosted database's connection URL. When set, it overrides the local MySQL `DB_*` settings. For Render, add the database URL in the web service's Environment settings and run `python manage.py migrate` as the Pre-Deploy Command rather than the Build Command.
 
 Run migrations, create an admin user, and optionally load sample data:
 ```bash
